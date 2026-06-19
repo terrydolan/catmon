@@ -1,0 +1,25 @@
+# Raspberry Pi (Bullseye) System-level dependencies.
+# These are NOT installed via pip. Install via apt BEFORE creating the venv:
+#
+#   sudo apt install -y python3-picamera2 python3-rpi.gpio
+#
+# The catmon venv is created WITHOUT --system-site-packages to avoid
+# cryptography package conflicts on Bullseye. picamera2 and RPi.GPIO are
+# accessed by appending the system site-packages path at runtime (see catmon.py).
+#
+# This file is documentation only — do not pass it to pip install -r.
+#
+# Note this approach is likely to change in a later version of the rpi operating
+# system.
+
+python3-picamera2
+python3-rpi.gpio
+
+# Latest running versions
+# picamera2==0.3.12  # managed by Bullseye (system apt, unchanged)
+# RPi.GPIO==0.7.0  # managed by Bullseye (system apt, unchanged)
+
+# System SSL and python wrapper managed by Bullseye (system apt, unchanged)
+# OpenSSL C library:        1.1.1        (package: openssl / libssl1.1)
+# pyOpenSSL 20.0.1:         apt package: python3-openssl
+# cryptography 3.3.2:       apt package: python3-cryptography

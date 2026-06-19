@@ -71,7 +71,8 @@ class CatmonTestModeManager:
         logger_ctmm.debug(f"get_test_image: {image_pattern=}, {copy_to_cwd=}")
         if not image_pattern:
             image_pattern = self.image_pattern_default
-            logger_ctmm.debug(f"get_test_image: image pattern default set: {image_pattern=}")
+            logger_ctmm.debug(f"get_test_image: image pattern default set: "
+                              f"{image_pattern=}")
         
         image_list = glob.glob(image_pattern)      
         if not image_list:
@@ -86,9 +87,11 @@ class CatmonTestModeManager:
             test_image_name = f"{self.test_file_prefix}{base_image_name}"
             if not os.path.exists(test_image_name):
                 shutil.copy(image_choice, test_image_name)
-                logger_ctmm.debug(f"get_test_image: image {base_image_name=} copied to cwd as {test_image_name}")
+                logger_ctmm.debug(f"get_test_image: image {base_image_name=} copied "
+                                  f"to cwd as {test_image_name}")
             else:
-                logger_ctmm.debug(f"get_test_image: image {test_image_name=} already exists in cwd")
+                logger_ctmm.debug(f"get_test_image: image {test_image_name=} already "
+                                  f"exists in cwd")
                 
             return test_image_name
         else:
@@ -113,9 +116,11 @@ if __name__ == "__main__":
     print(f"random image 3, with copy: {ctmm.get_test_image()=}")
     print(f"random image 4, with copy: {ctmm.get_test_image()=}")
     print()
-    print(f"random image 5, with copy: {ctmm.get_test_image(image_pattern='./images/2023*.jpg')=}")
+    print(f"random image 5, with copy:"
+          f" {ctmm.get_test_image(image_pattern='./images/2023*.jpg')=}")
     print(f"random image 6, with copy: {ctmm.get_test_image('./images/unseen_boo*')=}")
     print()
-    print(f"random image 7, not found: {ctmm.get_test_image(image_pattern='nofilelikethis*')=}")
+    print(f"random image 7, not found: "
+          f"{ctmm.get_test_image(image_pattern='nofilelikethis*')=}")
     
         

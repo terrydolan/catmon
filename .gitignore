@@ -22,11 +22,14 @@ Thumbs.db
 
 # ignore files holing tokens and secrets
 catmon.ini
-client_secrets.json
-keyfile.p12
+gdrive_keyfile.json
 
 # untracked test files
 test*.*
+test*/*
+
+# untracked scripts
+bin/*
 
 # jupyter notebook and checkpoint files
 .ipynb_checkpoints/
@@ -35,19 +38,20 @@ test*.*
 .idea/
 /.idea
 
-# archive and tmp folder files
+# archive, local docs and tmp folder files
 archive*/
+docs*/
 snapshot*/
 tmp*/
 */tmp*.*
 */tmp*/
 
-# ignore all catmonic files (available from github)
-catmonic*/*
+# ignore all local images
 images/*
 
 # override
 !requirements.txt
+!requirements-rpi-sys.txt
 
 
 
