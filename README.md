@@ -21,7 +21,7 @@ images of Boo and Simba.
 *Catmonic* correctly classifies most of the images. 
 
 *Catmon* was updated in June 2026 to change the tweet target to
-[@boosimba on Bluesky](https://boosimba.bsky.social) from
+[@boosimba on Bluesky](https://bsky.app/profile/boosimba.bsky.social) from
 [@boosimba on Twitter](https://twitter.com/boosimba).
 
 # Set Up
