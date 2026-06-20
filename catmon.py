@@ -194,7 +194,7 @@ GPIO.setmode(GPIO.BCM)  # choose BCM convention (rather than BOARD)
 REED_SWITCH_INPUT_PIN = 23  # selected gpio pin for reed switch input
 REED_SWITCH_BOUNCE_TIME = 400  # ignore switch activation for this many ms
 EVENT_GAP = 5  # ignore subsequent events for this many seconds after initial event
-TWEET_BOILER_PLATE_TEXT = 'Auto-tweet from :catmon'  # common text for all tweets
+TWEET_BOILER_PLATE_TEXT = 'Auto-tweet from catmon:'  # common text for all tweets
 
 # picamera2 settings
 # ref: https://datasheets.raspberrypi.com/camera/picamera2-manual.pdf
